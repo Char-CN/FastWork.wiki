@@ -1,0 +1,1 @@
+English | [中文] (https://github.com/Char-CN/FastWork/wiki/%E9%A6%96%E9%A1%B5)
