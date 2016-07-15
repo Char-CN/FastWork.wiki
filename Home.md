@@ -1,1 +1,1 @@
-Welcome to the FastWork wiki!
+English | [中文] (https://github.com/Alibaba/fastjson/wiki/%E9%A6%96%E9%A1%B5)
