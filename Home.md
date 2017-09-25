@@ -2,7 +2,7 @@ English | [中文] (https://github.com/Char-CN/FastWork/wiki/%E9%A6%96%E9%A1%B5)
 
 preface : When you login to the machine, you can use the go command to simplify the operation of the password each time you need to enter the password.
 
-condition : You must install expect5.45 (version compatible 4.x)
+condition : You must install expect5.45 (version compatible 4.x) and ssh
 
 remark : If you install command, you can use command [go hyy] login you machine, the 'hyy' is alias name, you must config ~/.go file, must mapping hyy to host、username、password、port.
 
