@@ -8,6 +8,7 @@ remark : If you install command, you can use command [go hyy] login you machine,
 
 1.How to install [go goscp db] command?
 > sh install.sh -f
+
 Mac:
 > sudo sh install.sh -f /bin
 
