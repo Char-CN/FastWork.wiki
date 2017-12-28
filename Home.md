@@ -9,7 +9,7 @@ remark : If you install command, you can use command [go hyy] login you machine,
 1.How to install [go goscp db] command?
 > sh install.sh -f
 
-Mac:
+Mac Os install:
 > sudo sh install.sh -f /bin
 
 2.How to edit ~/.go file?
