@@ -40,7 +40,7 @@ English | [中文] (https://github.com/Char-CN/FastWork/wiki/%E9%A6%96%E9%A1%B5)
 
 #### 4. Use the goscp command
 
->将本机 ~/test/* 文件全部拷贝到目标机器(hyy)的 ~/ 目录下
+>Copy all ~~test/* files of this machine to the ~/ directory of the target machine (hyy)
 
 `goscp hyy ~/test/*:~`
 
