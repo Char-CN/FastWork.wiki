@@ -1,63 +1,35 @@
-English | [中文] (https://github.com/Char-CN/FastWork/wiki/%E9%A6%96%E9%A1%B5)
+##### FastWork is a command to quickly log in to the machine and database. It is generally used for private machines. It will save the password to the file (if you need to encrypt it yourself). The command includes go, goscp, db, which are used to log in to the machine. Directly transfer files and log in to the mysql database.
 
-### Preface: Usually you need to enter a password when logging in to the server or database using the command line. How to log in quickly?
-     
-* 1.install Fastwork
-* 2.config ~/.go and ~/.db
-* 3.use go hyy
-
-### dependence
+### Dependency
 * expect5.x or expect4.x
 * SSH
 
-### manual
+### Installation
 
----
-
-#### 1. Install【go、goscp、db】
-
->By default installed to /usr/local/bin you can change the installation directory or add the bin directory to the environment variable
+> Default installation to /usr/local/bin You can change the installation directory or add the bin directory to the environment variable
 
 `sudo sh install.sh /usr/local/bin`
 
----
-
-#### 2. Edit config file（~/.go）
-
->config paramter : alias_name -h host_name -u user_name [-P password] [-p port]
->
->config exsample : hyy -h 192.168.0.110 -u root -P root -p 222
-
+### Configuration
 `vi ~/.go`
+>Parameter description: Short chain name -h Host name -u User name [-P password] [-p port]
+>
+>Configuration example: hyy -h 192.168.0.110 -u root -P root -p 222
 
----
+`vi ~/.db`
+>Parameter description: Short chain name -h Host name -u User name -P Password [-p port] [-D database]
+>
+>Configuration example: my -h 192.168.0.110 -u root -p root -P 3306 -D test
 
-#### 3. Use the go command
+### Use
+>Login Short chain name Hyy's machine
 
 `go hyy`
-
----
-
-#### 4. Use the goscp command
 
 >Copy all ~~test/* files of this machine to the ~/ directory of the target machine (hyy)
 
 `goscp hyy ~/test/*:~`
 
----
-
-#### 5. Edit config file（~/.db）
-
->config paramter : alias_name -h host_name -u user_name -P password [-p port] [-D database]
->
->config exsample : my -h 192.168.0.110 -u root -p root -P 3306 -D test
-
-`vi ~/.db`
-
----
-
-#### 6. Use the db command
+>Open mysql database
 
 `db my`
-
----
